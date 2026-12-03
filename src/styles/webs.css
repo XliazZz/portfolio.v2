@@ -1,0 +1,40 @@
+/* Styles for /webs-demos only: a warm, plain-language look for shop owners, unrelated to the Neon Future portfolio. */
+@import "tailwindcss" source(none);
+@source "../pages/webs-demos.astro";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #f7f2e8;
+  --color-paper-2: #efe6d3;
+  --color-card: #fffdf8;
+  --color-ink: #1f1b16;
+  --color-ink-soft: #5a5046;
+  --color-line: #dccfb8;
+  --color-tomato: #c8401f;
+  --color-tomato-dark: #a8341a;
+  --color-wa: #157347;
+  --color-wa-dark: #0f5c38;
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/outfit.woff2") format("woff2");
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
