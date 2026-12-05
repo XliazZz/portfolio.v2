@@ -7,12 +7,12 @@ import outfit from "../assets/fonts/outfit.woff2?url";
 const DEMOS_BASE = "https://xliazzz.github.io/demos/";
 const phone = "5491148884304";
 const wa = (text: string) => `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
-const waDemo = wa("Hola Elías, vi tus webs y quiero una demo para mi negocio.");
+const waDemo = wa("Hola! Vi las webs de Persiana Estudio y quiero una demo para mi negocio.");
 const email = "eliasdev1912@gmail.com";
 
-const title = "Páginas web para comercios en CABA | Elías Martínez";
+const title = "Páginas web para comercios | Persiana Estudio";
 const description =
-  "Webs a medida para comercios de Villa Crespo, Palermo, Almagro y Caballito: aparecé en Google y recibí pedidos y turnos por WhatsApp. Te armo una demo con tu nombre antes de que pagues.";
+  "Webs a medida para comercios de todo el país: aparecé en Google y recibí pedidos y turnos por WhatsApp. Te armamos una demo con tu nombre antes de que pagues.";
 const canonical = new URL("/webs-demos/", Astro.site).href;
 const ogImage = new URL("/webs-demos/pizza-franca.webp", Astro.site).href;
 
@@ -40,30 +40,30 @@ const includes = [
 ];
 
 const steps = [
-  { t: "Me escribís", d: "Por WhatsApp, contándome qué hace tu negocio. Con el nombre y la dirección me alcanza." },
-  { t: "Te armo una demo", d: "Una web de muestra con tu nombre, para que veas cómo quedaría. Sin costo y sin compromiso." },
+  { t: "Nos escribís", d: "Por WhatsApp, contándonos qué hace tu negocio. Con el nombre y la dirección alcanza." },
+  { t: "Te armamos una demo", d: "Una web de muestra con tu nombre, para que veas cómo quedaría. Sin costo y sin compromiso." },
   { t: "La ajustamos", d: "Le ponemos tus fotos, precios y horarios, y cambiamos lo que no te guste." },
   { t: "La publicamos", d: "Queda online y empezás a recibir consultas." },
 ];
 
 const faqs = [
-  { q: "¿Necesito saber de computación?", a: "No. Vos me pasás la información (fotos, precios, horarios) y yo me encargo de todo lo demás." },
+  { q: "¿Necesito saber de computación?", a: "No. Vos nos pasás la información (fotos, precios, horarios) y nosotros nos encargamos de todo lo demás." },
   { q: "Ya tengo Instagram, ¿para qué quiero una web?", a: "Instagram casi no aparece cuando alguien busca en Google «tu rubro en tu barrio». La web sí, y además contesta sola las preguntas de siempre y te manda los pedidos ordenados." },
   { q: "¿Qué incluye la cuota mensual?", a: "El hosting (que la web esté siempre online) y el mantenimiento." },
   { q: "¿Y si después quiero vender online?", a: "Se puede sumar una tienda con carrito y panel para cargar tus productos. Arranca en $300.000; mirá el ejemplo de la tienda de óptica más arriba." },
-  { q: "¿Trabajás solo en Villa Crespo?", a: "Estoy en Villa Crespo, pero trabajo con comercios de toda la ciudad: Palermo, Almagro, Caballito, Chacarita, Colegiales y más." },
+  { q: "¿Trabajan solo en Buenos Aires?", a: "No. Estamos en Villa Crespo, pero trabajamos con comercios de todo el país: todo se hace por WhatsApp, sin que tengas que moverte." },
 ];
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Elías Martínez · Páginas web para comercios",
+  name: "Persiana Estudio · Páginas web para comercios",
   url: canonical,
   telephone: `+${phone}`,
   email: `mailto:${email}`,
   address: { "@type": "PostalAddress", addressLocality: "Villa Crespo, Buenos Aires", addressCountry: "AR" },
-  areaServed: ["Villa Crespo", "Palermo", "Almagro", "Caballito", "Chacarita", "Colegiales", "Ciudad Autónoma de Buenos Aires"],
-  priceRange: "$150.000",
+  areaServed: "AR",
+  priceRange: "$100.000",
 };
 
 const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
@@ -77,10 +77,9 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/webs-demos/persiana-isotipo.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#f7f2e8" />
+    <meta name="theme-color" content="#F7F1E6" />
     <link rel="preload" href={outfit} as="font" type="font/woff2" crossorigin />
 
     <meta property="og:title" content={title} />
@@ -99,8 +98,8 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
 
     <header class="sticky top-0 z-40 border-b border-line/70 bg-paper/90 backdrop-blur">
       <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        <a href="#main" class="font-display text-lg font-semibold leading-tight">
-          Elías Martínez<span class="block font-sans text-xs font-normal text-ink-soft">Webs para comercios</span>
+        <a href="#main" class="block">
+          <img src="/webs-demos/persiana-logo.svg" alt="Persiana Estudio" width="666" height="170" class="h-10 w-auto" />
         </a>
         <nav class="flex items-center gap-5 text-sm">
           <a href="#ejemplos" class="hidden text-ink-soft hover:text-ink sm:inline">Ejemplos</a>
@@ -119,23 +118,23 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
       <section class="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-12 pb-16 sm:px-6 lg:grid-cols-[1.05fr_1fr] lg:pt-20 lg:pb-24">
         <div>
           <p class="mb-5 inline-block rounded-full border border-line bg-card px-3 py-1 text-sm text-ink-soft">
-            Páginas web para comercios · Villa Crespo y alrededores
+            Páginas web para comercios · Desde Villa Crespo a todo el país
           </p>
           <h1 class="font-display text-4xl leading-[1.08] font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl">
             Que te encuentren en Google y te escriban <em class="text-tomato">por WhatsApp</em>.
           </h1>
           <p class="mt-6 max-w-xl text-lg text-ink-soft">
-            Hago webs a medida para comercios del barrio: con tus horarios, tus precios y un botón que te manda el pedido o el turno ya armado.
+            Hacemos webs a medida para comercios de barrio: con tus horarios, tus precios y un botón que te manda el pedido o el turno ya armado.
           </p>
           <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a href={waDemo} class="inline-flex items-center justify-center rounded-full bg-tomato px-6 py-3.5 text-base font-semibold text-white shadow-sm hover:bg-tomato-dark">
+            <a href={waDemo} class="inline-flex items-center justify-center rounded-full bg-naranja px-6 py-3.5 text-base font-semibold text-ink shadow-sm hover:bg-naranja-dark">
               Quiero una demo gratis
             </a>
             <a href="#ejemplos" class="inline-flex items-center justify-center rounded-full border border-ink/20 px-6 py-3.5 text-base font-semibold hover:border-ink/50">
               Ver ejemplos
             </a>
           </div>
-          <p class="mt-5 text-sm text-ink-soft">Te armo una web de muestra con tu nombre antes de que pagues nada.</p>
+          <p class="mt-5 text-sm text-ink-soft">Te armamos una web de muestra con tu nombre antes de que pagues nada.</p>
         </div>
 
         <div class="relative mx-auto w-full max-w-xl" aria-hidden="true">
@@ -175,9 +174,9 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
       <!-- Demos -->
       <section id="ejemplos" class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:px-6 lg:py-24">
         <div class="max-w-3xl">
-          <h2 class="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">Webs que armé para comercios de la zona</h2>
+          <h2 class="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">Webs que armamos para comercios</h2>
           <p class="mt-4 text-ink-soft">
-            Cada una tiene una herramienta pensada para su rubro. Son <strong class="font-semibold text-ink">demos de muestra</strong>: las armé por mi cuenta para mostrarle a cada negocio cómo podría quedar su web. No son sus sitios oficiales.
+            Cada una tiene una herramienta pensada para su rubro. Son <strong class="font-semibold text-ink">demos de muestra</strong>: las armamos por nuestra cuenta para mostrarle a cada negocio cómo podría quedar su web. No son sus sitios oficiales.
           </p>
         </div>
 
@@ -230,7 +229,7 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
         <div class="mt-10 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
           <div class="rounded-2xl border-2 border-ink bg-card p-7 sm:p-9">
             <h3 class="text-lg font-semibold">Web a medida para tu negocio</h3>
-            <p class="mt-4 font-display text-5xl font-semibold tracking-tight">$150.000</p>
+            <p class="mt-4 font-display text-5xl font-semibold tracking-tight">$100.000</p>
             <p class="mt-1 text-ink-soft">pago único, más <strong class="font-semibold text-ink">$15.000 por mes</strong> de hosting y mantenimiento</p>
             <ul class="mt-7 space-y-3">
               {includes.map((i) => (
@@ -240,7 +239,7 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
                 </li>
               ))}
             </ul>
-            <a href={waDemo} class="mt-8 inline-flex w-full items-center justify-center rounded-full bg-tomato px-6 py-3.5 font-semibold text-white hover:bg-tomato-dark sm:w-auto">
+            <a href={waDemo} class="mt-8 inline-flex w-full items-center justify-center rounded-full bg-naranja px-6 py-3.5 font-semibold text-ink hover:bg-naranja-dark sm:w-auto">
               Pedir mi demo gratis
             </a>
           </div>
@@ -289,14 +288,14 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
 
       <!-- Final CTA -->
       <section class="px-4 pb-20 sm:px-6">
-        <div class="mx-auto max-w-6xl rounded-3xl bg-tomato px-6 py-14 text-center text-white sm:px-12">
-          <h2 class="mx-auto max-w-2xl font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">¿Tenés un negocio? Te armo la demo con tu nombre.</h2>
-          <p class="mx-auto mt-4 max-w-xl text-white/85">Escribime por WhatsApp, contame qué hacés y te mando cómo quedaría tu web.</p>
+        <div class="mx-auto max-w-6xl rounded-3xl bg-naranja px-6 py-14 text-center text-ink sm:px-12">
+          <h2 class="mx-auto max-w-2xl font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">¿Tenés un negocio? Te armamos la demo con tu nombre.</h2>
+          <p class="mx-auto mt-4 max-w-xl text-ink/80">Escribinos por WhatsApp, contanos qué hacés y te mandamos cómo quedaría tu web.</p>
           <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <a href={waDemo} class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3.5 font-semibold text-tomato-dark hover:bg-paper">
+            <a href={waDemo} class="inline-flex items-center justify-center rounded-full bg-ink px-6 py-3.5 font-semibold text-paper hover:bg-ink/85">
               Escribir por WhatsApp
             </a>
-            <a href={`mailto:${email}`} class="font-semibold underline decoration-white/40 decoration-2 underline-offset-4 hover:decoration-white">{email}</a>
+            <a href={`mailto:${email}`} class="font-semibold underline decoration-ink/40 decoration-2 underline-offset-4 hover:decoration-ink">{email}</a>
           </div>
         </div>
       </section>
@@ -304,7 +303,7 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
 
     <footer class="border-t border-line">
       <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-sm text-ink-soft sm:flex-row sm:justify-between sm:px-6">
-        <p>Elías Martínez · Páginas web para comercios · Villa Crespo, CABA</p>
+        <p>Persiana Estudio · Páginas web para comercios · Villa Crespo, Buenos Aires</p>
         <p>WhatsApp <a href={waDemo} class="underline underline-offset-2 hover:text-ink">+54 9 11 4888-4304</a></p>
       </div>
     </footer>

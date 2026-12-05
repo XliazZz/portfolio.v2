@@ -1,19 +1,22 @@
-/* Styles for /webs-demos only: a warm, plain-language look for shop owners, unrelated to the Neon Future portfolio. */
+/* Styles for /webs-demos only (Persiana Estudio brand): a warm, plain-language look for shop owners, unrelated to the Neon Future portfolio. */
 @import "tailwindcss" source(none);
 @source "../pages/webs-demos.astro";
 
 @theme {
   --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 
-  --color-paper: #f7f2e8;
+  --color-paper: #f7f1e6;
   --color-paper-2: #efe6d3;
   --color-card: #fffdf8;
-  --color-ink: #1f1b16;
+  --color-ink: #1e1f22;
   --color-ink-soft: #5a5046;
   --color-line: #dccfb8;
   --color-tomato: #c8401f;
   --color-tomato-dark: #a8341a;
+  /* naranja de Persiana Estudio: solo como fondo, con texto ink encima */
+  --color-naranja: #ff5a1f;
+  --color-naranja-dark: #f04a10;
   --color-wa: #157347;
   --color-wa-dark: #0f5c38;
 }
@@ -23,6 +26,12 @@
   font-weight: 400 700;
   font-display: swap;
   src: url("../assets/fonts/outfit.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 500 700;
+  font-display: swap;
+  src: url("../assets/fonts/space-grotesk.woff2") format("woff2");
 }
 
 html {
