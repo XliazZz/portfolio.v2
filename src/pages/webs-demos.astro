@@ -10,9 +10,9 @@ const wa = (text: string) => `https://wa.me/${phone}?text=${encodeURIComponent(t
 const waDemo = wa("Hola! Vi las webs de Persiana Estudio y quiero una demo para mi negocio.");
 const email = "eliasdev1912@gmail.com";
 
-const title = "Páginas web para comercios | Persiana Estudio";
+const title = "Páginas web para negocios | Persiana Estudio";
 const description =
-  "Webs a medida para comercios de todo el país: aparecé en Google y recibí pedidos y turnos por WhatsApp. Te armamos una demo con tu nombre antes de que pagues.";
+  "Webs a medida para negocios de todo el país: aparecé en Google y recibí pedidos y turnos por WhatsApp. Te armamos una demo con tu nombre antes de que pagues.";
 const canonical = new URL("/webs-demos/", Astro.site).href;
 const ogImage = new URL("/webs-demos/pizza-franca.webp", Astro.site).href;
 
@@ -48,16 +48,16 @@ const steps = [
 
 const faqs = [
   { q: "¿Necesito saber de computación?", a: "No. Vos nos pasás la información (fotos, precios, horarios) y nosotros nos encargamos de todo lo demás." },
-  { q: "Ya tengo Instagram, ¿para qué quiero una web?", a: "Instagram casi no aparece cuando alguien busca en Google «tu rubro en tu barrio». La web sí, y además contesta sola las preguntas de siempre y te manda los pedidos ordenados." },
+  { q: "Ya tengo Instagram, ¿para qué quiero una web?", a: "Instagram casi no aparece cuando alguien busca en Google «tu rubro en tu zona». La web sí, y además contesta sola las preguntas de siempre y te manda los pedidos ordenados." },
   { q: "¿Qué incluye la cuota mensual?", a: "El hosting (que la web esté siempre online) y el mantenimiento." },
   { q: "¿Y si después quiero vender online?", a: "Se puede sumar una tienda con carrito y panel para cargar tus productos. Arranca en $300.000; mirá el ejemplo de la tienda de óptica más arriba." },
-  { q: "¿Trabajan solo en Buenos Aires?", a: "No. Estamos en Villa Crespo, pero trabajamos con comercios de todo el país: todo se hace por WhatsApp, sin que tengas que moverte." },
+  { q: "¿Trabajan solo en Buenos Aires?", a: "No. Estamos en Villa Crespo, pero trabajamos con negocios de todo el país: todo se hace por WhatsApp, sin que tengas que moverte." },
 ];
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Persiana Estudio · Páginas web para comercios",
+  name: "Persiana Estudio · Páginas web para negocios",
   url: canonical,
   telephone: `+${phone}`,
   email: `mailto:${email}`,
@@ -118,13 +118,13 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
       <section class="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-12 pb-16 sm:px-6 lg:grid-cols-[1.05fr_1fr] lg:pt-20 lg:pb-24">
         <div>
           <p class="mb-5 inline-block rounded-full border border-line bg-card px-3 py-1 text-sm text-ink-soft">
-            Páginas web para comercios · Desde Villa Crespo a todo el país
+            Páginas web para negocios · Desde Villa Crespo a todo el país
           </p>
           <h1 class="font-display text-4xl leading-[1.08] font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl">
             Que te encuentren en Google y te escriban <em class="text-tomato">por WhatsApp</em>.
           </h1>
           <p class="mt-6 max-w-xl text-lg text-ink-soft">
-            Hacemos webs a medida para comercios de barrio: con tus horarios, tus precios y un botón que te manda el pedido o el turno ya armado.
+            Hacemos webs a medida para todo tipo de negocios: con tus horarios, tus precios y un botón que te manda el pedido o el turno ya armado.
           </p>
           <div class="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href={waDemo} class="inline-flex items-center justify-center rounded-full bg-naranja px-6 py-3.5 text-base font-semibold text-ink shadow-sm hover:bg-naranja-dark">
@@ -174,7 +174,7 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
       <!-- Demos -->
       <section id="ejemplos" class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:px-6 lg:py-24">
         <div class="max-w-3xl">
-          <h2 class="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">Webs que armamos para comercios</h2>
+          <h2 class="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">Webs que armamos para negocios</h2>
           <p class="mt-4 text-ink-soft">
             Cada una tiene una herramienta pensada para su rubro. Son <strong class="font-semibold text-ink">demos de muestra</strong>: las armamos por nuestra cuenta para mostrarle a cada negocio cómo podría quedar su web. No son sus sitios oficiales.
           </p>
@@ -303,7 +303,7 @@ const hero = ["pizza-franca", "veterinaria-merli", "alfa-barber-shop"];
 
     <footer class="border-t border-line">
       <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-sm text-ink-soft sm:flex-row sm:justify-between sm:px-6">
-        <p>Persiana Estudio · Páginas web para comercios · Villa Crespo, Buenos Aires</p>
+        <p>Persiana Estudio · Páginas web para negocios · Villa Crespo, Buenos Aires</p>
         <p>WhatsApp <a href={waDemo} class="underline underline-offset-2 hover:text-ink">+54 9 11 4888-4304</a></p>
       </div>
     </footer>
